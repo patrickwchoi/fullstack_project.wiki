@@ -29,3 +29,11 @@
 |`content`         |string      |not null                       |
 |`timestamp`       |date        |not null                       |
 
+## `likes`
+|column name       |data type   |details                        |
+|------------------|------------|-------------------------------|
+|`id`              |bigint      |not null, primary key          |
+|`user_id`         |bigint      |not null                       |
+|`post_id`         |bigint      |not null                       |
+
+

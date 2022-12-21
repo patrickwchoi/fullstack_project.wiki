@@ -5,14 +5,12 @@
     * `UserForm`
 * `/signup`
     * `UserForm`
-* `/home`
+* `/user/:user_id/home`
+    * `postIndex`
+* `/user/:user_id/post/index`
     * `postIndex`
 * `/user/:user_id/post/new`
     * `postForm`
 * `/user/:user_id/post/:post_id/show`
-* `/post/:post_id/edit`
+* `/user/:user_id/post/:post_id/edit`
     * `postForm`
-* `/channels/new`
-    * `ChannelForm`
-* `/channels/:channel_id/edit`
-    * `ChannelForm`

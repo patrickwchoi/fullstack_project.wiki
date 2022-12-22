@@ -63,7 +63,8 @@
 - belongs_to post
 - belongs_to comment
 
-## follows
+## `follows`
+|column name       |data type   |details                        |
 |------------------|------------|-------------------------------|
 |`id`              |bigint      |not null, primary key          |
 |`user_id`         |bigint      |not null, indexed, foreign_key |

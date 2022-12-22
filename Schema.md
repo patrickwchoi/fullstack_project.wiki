@@ -16,6 +16,7 @@
 - index on session_token, unique: true
 - has_many likes
 - has_many posts
+- has_many follows
 
 ## `posts`
 |column name       |data type   |details                        |
@@ -36,14 +37,17 @@
 |column name       |data type   |details                        |
 |------------------|------------|-------------------------------|
 |`id`              |bigint      |not null, primary key          |
-|`author_id`       |bigint      |not null                       |
-|`post_id`         |bigint      |not null                       |
+|`author_id`       |bigint      |not null, indexed, foreign_key |
+|`post_id`         |bigint      |not null, indexed, foreign_key |
 |`content`         |string      |not null                       |
 |`timestamp`       |date        |not null                       |
 |`created_at`      |datetime    |not null                       |
 
+- author_id references users
+- post_id references posts
 - belongs_to author
 - belongs_to post
+- has_many likes
 
 ## `likes`
 |column name       |data type   |details                        |
@@ -57,20 +61,24 @@
 - post_id references post
 - belongs_to author
 - belongs_to post
+- belongs_to comment
 
 ## follows
 |------------------|------------|-------------------------------|
 |`id`              |bigint      |not null, primary key          |
-|`user_id`         |bigint      |not null                       |
-|`follower_id`     |bigint      |not null                       |
+|`user_id`         |bigint      |not null, indexed, foreign_key |
+|`follower_id`     |bigint      |not null, indexed, foreign_key |
 |`created_at`      |datetime    |not null                       |
 
+- user_id references users
+- follower_id references users
+- user_id belongs_to user
 
 ## `hashtags`
 |column name       |data type   |details                        |
 |------------------|------------|-------------------------------|
 |`id`              |bigint      |not null, primary key          |
-|`post_id`         |bigint      |not null                       |
+|`post_id`         |bigint      |not null, indexed, foreign_key |
 |`created_at`      |datetime    |not null                       |
 
 ??

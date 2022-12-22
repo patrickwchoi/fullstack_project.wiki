@@ -7,14 +7,12 @@
         hastag: "#blueberries #blue",
         content: img url of a blueberry,
         author_id: 1,
-        likes_id_arr: [1]
       }
       2: {
         id: 2,
         hastag: "#cherry #red",
         content: "cherries are so pretty, they are so red",
         author_id: 1,
-        likes_id_arr: []
       }
       3: {
         id: 3
@@ -26,13 +24,13 @@
     }
     users: {
       1: {
-        id: 1
+        id: 1, 
         username: "patrick",   
         profile_pic: 'patrick.png'
       }
       2: {
-        id: 2
-        username: "thomas_boy"
+        id: 2,
+        username: "thomas_boy",
         profile_pic: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
     }
@@ -42,6 +40,10 @@
            user_id: 2
            post_id: 1
         }
+    },
+
+    comments: {
+
     }
   }
   ui: {
@@ -56,3 +58,5 @@
 }
 
 ```
+
+- I guess we don't need arrays of ids for has_many associations

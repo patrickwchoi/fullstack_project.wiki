@@ -11,12 +11,17 @@
   + A signed in User can create posts
   + 1 day
 
-### 3. Reposting, Liking, and Commenting on other posts
-  + A signed in User can interact in a multitude of ways with posts
-  + 3 days
-
-### 4. Saving Posts
-  + A signed in user can save posts to a private list
+### 3. Liking Posts
+  + A signed in User can like posts
   + 1 day
 
+### 4. Commenting on Posts and Comments
+  + A signed in User can comment on posts and comments
+  + 2 day
+
+
 ### 5. Hosting
+
+### Extra Ideas:
+  + hashtags
+  + saving posts

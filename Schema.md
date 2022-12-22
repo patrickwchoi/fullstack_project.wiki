@@ -17,6 +17,7 @@
 - has_many likes
 - has_many posts
 - has_many follows
+- has_many followers
 
 ## `posts`
 |column name       |data type   |details                        |
@@ -32,6 +33,7 @@
 - has_many comments
 - has_many likes
 - has_many hashtags
+
 
 ## `comments`
 |column name       |data type   |details                        |
@@ -73,6 +75,7 @@
 
 - user_id references users
 - follower_id references users
+- [user_id, follower_id] is unique
 - user_id belongs_to user
 
 ## `hashtags`

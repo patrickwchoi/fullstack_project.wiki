@@ -8,8 +8,11 @@
 |`email`           |string      |not null, indexed, unique      |
 |`password_digest` |string      |not null                       |
 |`session_token`   |string      |not null, indexed, unique      |
-|`profile_pic`     |string      |                               |
+|`profile_pic`     |text        |not null, default: 'pic_url'   |
+|`bio`             |text        |                               |
 |`created_at`      |datetime    |not null                       |
+|`updated_at`      |datetime    |not null                       |
+
 
 - index on username, unique: true
 - index on email, unique: true

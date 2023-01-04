@@ -27,7 +27,10 @@
 |------------------|------------|-------------------------------|
 |`id`              |bigint      |not null, primary key          |
 |`author_id`       |bigint      |not null, indexed, foreign_key |
-|`content`         |string      |not null                       |
+|`title`           |string      |                               |
+|`body`            |text        |not null                       |
+|`content_url`     |text        |                               |
+|`hashtags`        |string      |                               |
 |`timestamp`       |date        |not null                       |
 |`created_at`      |datetime    |not null                       |
 
@@ -44,7 +47,7 @@
 |`id`              |bigint      |not null, primary key          |
 |`author_id`       |bigint      |not null, indexed, foreign_key |
 |`post_id`         |bigint      |not null, indexed, foreign_key |
-|`content`         |string      |not null                       |
+|`body`            |string      |not null                       |
 |`timestamp`       |date        |not null                       |
 |`created_at`      |datetime    |not null                       |
 

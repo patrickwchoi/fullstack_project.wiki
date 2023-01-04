@@ -30,7 +30,6 @@
 |`title`           |string      |                               |
 |`body`            |text        |not null                       |
 |`content_url`     |text        |                               |
-|`hashtags`        |string      |                               |
 |`timestamp`       |date        |not null                       |
 |`created_at`      |datetime    |not null                       |
 
